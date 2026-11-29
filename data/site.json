@@ -20,8 +20,8 @@
    },
    "problem": "Audit findings were written up by hand after each walk, details got lost along the way, and follow-up actions often slipped past their deadline.",
    "role": "Defined the requirements, wrote the IT spec and built the working mobile prototype.",
-   "approach": "",
-   "results": "",
+   "approach": "Auditors photograph and narrate each finding; speech is converted to text and the system drafts a corrective-action record only from traceable data. A person confirms it before the record is created, and the owner uploads evidence within seven days. Built as a mobile web app (PWA) that works offline, with as few taps as possible.",
+   "results": "Delivered the IT requirements and a full system build spec, plus a working phone prototype whose full flow was tested end to end. A small pilot is planned first.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -29,7 +29,9 @@
     "status": "原型",
     "desc": "稽核人員在現場拍照並口述問題，系統自動產生可追溯的改善單草稿，七天內完成改善結案。",
     "problem": "稽核發現都是巡完後才手寫整理，細節容易遺漏，後續改善也常超過期限。",
-    "role": "定義需求、撰寫 IT 規格書，並做出可實際操作的手機版原型。"
+    "role": "定義需求、撰寫 IT 規格書，並做出可實際操作的手機版原型。",
+    "approach": "稽核人員邊拍照邊口述，語音自動轉成文字，系統只依可追溯的資料產生改善單草稿，人員確認後才正式建單，負責人 7 天內上傳改善佐證。以手機網頁版（PWA）開發，可離線暫存，並把操作點擊數壓到最少。",
+    "results": "完成 IT 需求規格書與系統建置規格書，做出可在手機上實際操作的原型，並完整測試過整個流程。規劃先小範圍試辦。"
    }
   },
   {
@@ -51,8 +53,8 @@
    },
    "problem": "Inspectors audited machines on a fixed rotation, while machines already showing anomalies in MES and SPC were not prioritized.",
    "role": "Proposed the concept and wrote the requirements for management and IT review.",
-   "approach": "",
-   "results": "",
+   "approach": "Every day, anomalous machines are pulled from MES and SPC, ranked by severity, matched to the existing audit checklists and dispatched to IPQC, so audits follow risk instead of a fixed rotation.",
+   "results": "Completed the proposal and requirements and presented them to management.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -60,7 +62,9 @@
     "status": "提案中",
     "desc": "每天早上依 MES 與 SPC 異常資料，自動排出待稽核機台清單並派工，讓稽核直接到有問題的地方。",
     "problem": "稽核人員依固定輪序巡查，已在 MES、SPC 出現異常的機台卻沒有被優先處理。",
-    "role": "提出構想並撰寫需求文件，供主管與 IT 評估。"
+    "role": "提出構想並撰寫需求文件，供主管與 IT 評估。",
+    "approach": "每天自動從 MES、SPC 撈出異常機台，依嚴重程度排序，對應現行稽核查檢表後派給 IPQC，讓稽核從固定輪巡改成依風險優先。",
+    "results": "完成提案與需求規格，已向主管報告。"
    }
   },
   {
@@ -82,8 +86,8 @@
    },
    "problem": "Inspection navigation was hard to follow, and first-article results were passed along by hand without a link to the work order.",
    "role": "Led the UI redesign and first-article inspection improvements, and coordinated the rollout across workstations.",
-   "approach": "",
-   "results": "",
+   "approach": "Redesigned the FAI, IPQC, TI and TO navigation. First-article results now come straight from inspection equipment and are judged automatically against quality standards, with defect photos, a QA sign-off step and a link to the MES work order.",
+   "results": "Live across many production workstations, with first-article gating now judged automatically from inspection data.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -91,7 +95,9 @@
     "status": "已上線",
     "desc": "主導檢驗系統介面改版與首件檢驗自動卡控，並導入多個生產工站。",
     "problem": "檢驗操作動線不易理解，首件結果靠人工傳遞，也沒有和工單連動。",
-    "role": "主導介面改版與首件檢驗優化，並協調各工站導入上線。"
+    "role": "主導介面改版與首件檢驗優化，並協調各工站導入上線。",
+    "approach": "重新設計 FAI、IPQC、TI、TO 的操作動線。首件判定改由檢測設備的結果自動回傳，依品保標準自動判定，加入缺陷照片與品保覆核放行，並和 MES 工單連動。",
+    "results": "已導入多個生產工站，首件判定改由檢測資料自動判斷。"
    }
   },
   {
@@ -113,8 +119,8 @@
    },
    "problem": "Each monthly notice meant manually masking names, trimming text and checking leave documents one by one.",
    "role": "Turned the HR requirements into the functional and program specs, including the review rules.",
-   "approach": "",
-   "results": "",
+   "approach": "Pulls approved records from EIP, anonymizes names, condenses notice text and screens leave-document photos, with HR reviewing borderline cases. Notices publish to EIP automatically when a case closes.",
+   "results": "Delivered the requirements, the program spec and the system integration spec.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -122,7 +128,9 @@
     "status": "開發中",
     "desc": "自動將姓名去識別化、精簡公告文字並審查請假證明照片，邊界案例保留人資人工覆核。",
     "problem": "每月公告都要人工遮罩姓名、刪修文字，並逐一檢查請假證明。",
-    "role": "將人資需求轉成功能與程式規格書，包含審查規則。"
+    "role": "將人資需求轉成功能與程式規格書，包含審查規則。",
+    "approach": "串接 EIP 核定資料，自動將姓名去識別化、精簡公告文字並審查請假證明照片，邊界案例保留人資覆核。結案後自動在 EIP 發布公告。",
+    "results": "已完成需求規格書、程式規格書與系統串接規格。"
    }
   },
   {
@@ -144,8 +152,8 @@
    },
    "problem": "Design staff repeated the same scheduling and scripting steps for every engineering job.",
    "role": "Defined the automation flow, tracked delivery and reported progress to leadership.",
-   "approach": "",
-   "results": "",
+   "approach": "Connects worksheet triggers, back-end scheduling, scripted processing and database write-back into one automated flow, starting with one-way data transfer to keep files safe.",
+   "results": "The WIP scheduling interface is live, and several processing scripts are already automated.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -153,7 +161,9 @@
     "status": "導入中",
     "desc": "工程資料從排件、腳本處理到資料庫回寫全程自動串接，不需人工交接。",
     "problem": "設計人員每一筆工程資料都要重複相同的排件與腳本步驟。",
-    "role": "定義自動化流程、追蹤開發進度並向高階主管報告。"
+    "role": "定義自動化流程、追蹤開發進度並向高階主管報告。",
+    "approach": "把工作表觸發、後台排件、腳本處理到資料庫回寫串成一條自動化流程，初期只做單向資料傳輸，確保檔案安全。",
+    "results": "WIP 排件介面已上線使用，多項處理腳本已自動化。"
    }
   },
   {
@@ -175,8 +185,8 @@
    },
    "problem": "Labels went missing or were swapped, thickness readings were copied by hand, and reel life was never recorded.",
    "role": "Defined the control rules and wrote the IT spec and data table definitions.",
-   "approach": "",
-   "results": "",
+   "approach": "Binds work order, material lot and reel ID to replace hand labeling, checks material on the way in, tracks reel usage automatically, and plans RFID for tracking across stations.",
+   "results": "Delivered the IT requirements and full data dictionary, with a phased rollout plan.",
    "link": "",
    "linkLabel": "",
    "zh": {
@@ -184,7 +194,9 @@
     "status": "規格完成",
     "desc": "以工單、材料批號與捲管 ID 三方綁定取代人工貼標，自動累計捲管使用次數，並規劃 RFID 導入。",
     "problem": "標籤遺失或貼錯、厚度靠人工抄錄，捲管壽命也沒有紀錄。",
-    "role": "定義卡控規則，撰寫 IT 規格書與資料表定義。"
+    "role": "定義卡控規則，撰寫 IT 規格書與資料表定義。",
+    "approach": "以工單、材料批號與捲管 ID 綁定取代人工貼標，入料時自動檢核，自動累計捲管使用狀況，並規劃以 RFID 做跨站追蹤。",
+    "results": "完成 IT 需求規格書與完整資料表定義，並規劃分階段導入。"
    }
   },
   {
@@ -193,8 +205,8 @@
    "featured": true,
    "title": "SubVerse",
    "subtitle": "Taiwan dive companion",
-   "status": "Pre-launch",
-   "tone": "build",
+   "status": "On the App Store",
+   "tone": "live",
    "desc": "An all-in-one app for divers in Taiwan: trip prep, sea conditions, a digital dive log, a certification wallet, and a 3D underwater world you can actually swim through.",
    "features": [
     "\"Can I dive today?\" signal for each dive site",
@@ -213,14 +225,14 @@
    },
    "problem": "Divers in Taiwan check sea conditions, logs and certifications across scattered apps and websites.",
    "role": "Solo: product, design, development and app-store release.",
-   "approach": "",
-   "results": "",
+   "approach": "Wrapped the web app as iOS and Android apps with Capacitor and built them in the cloud with Codemagic. Six signature features were built in order, from the \"Can I dive today?\" signal to 3D track replay.",
+   "results": "Live on the App Store.",
    "link": "https://claude.ai/artifact/7U7Zq7CdwLN9uf1UdYmFVE",
    "linkLabel": "Open web demo",
    "zh": {
     "title": "潛境 SubVerse",
     "subtitle": "台灣潛水夥伴",
-    "status": "上架準備中",
+    "status": "App Store 已上架",
     "desc": "給台灣潛水愛好者的一站式 App：行前準備、海況、電子潛水日誌、證照錢包，還有可以實際游動的 3D 水下世界。",
     "features": [
      "每個潛點的「今天能不能下水」燈號",
@@ -230,7 +242,9 @@
     ],
     "problem": "台灣潛水員要查海況、記日誌、帶證照，資訊散在各個 App 和網站。",
     "role": "一人完成：產品、設計、開發與上架。",
-    "linkLabel": "開啟網頁版"
+    "linkLabel": "開啟網頁版",
+    "approach": "以 Capacitor 把網頁打包成 iOS／Android App，用 Codemagic 雲端建置。6 項特色功能依序開發，從「今天能不能下水」燈號開始，到 3D 航跡重播。",
+    "results": "已在 App Store 上架。"
    },
    "icon": "media/icons/subverse.webp"
   },
@@ -256,8 +270,8 @@
    },
    "problem": "Beginners want to start with Bitcoin but don't know how dollar-cost averaging plays out or when to buy.",
    "role": "Solo: product, design and development.",
-   "approach": "",
-   "results": "",
+   "approach": "Monthly dollar-cost averaging back-tested on real historical prices. Users set their own indicator rules and see each day whether today is a buy day. Available in English, Traditional Chinese and Japanese.",
+   "results": "The web app is live and free for anyone to use.",
    "link": "https://susan-chiu.github.io/Smart_mouse/",
    "linkLabel": "Open the web app",
    "zh": {
@@ -272,7 +286,9 @@
     ],
     "problem": "新手想開始買比特幣，卻不知道定期定額的實際效果，也不知道何時該買。",
     "role": "一人完成：產品、設計與開發。",
-    "linkLabel": "開啟網頁版"
+    "linkLabel": "開啟網頁版",
+    "approach": "用真實歷史價格做每月定期定額回測，讓使用者自選技術指標規則，每天打開就看得到今天是否到買點。支援中、英、日三語。",
+    "results": "網頁版已上線，任何人都可以直接使用。"
    },
    "icon": "media/icons/smartsats.webp"
   },
@@ -300,8 +316,8 @@
    },
    "problem": "Paid courses are expensive, while many people have a skill they would happily teach in exchange.",
    "role": "Solo: product, full-stack development and deployment.",
-   "approach": "",
-   "results": "",
+   "approach": "Built the full stack from scratch: Supabase for data and accounts, Vercel for hosting, Stripe for payments and Web Push for notifications.",
+   "results": "Deployed with every test scenario passing.",
    "link": "https://jiyu-app.vercel.app",
    "linkLabel": "Open the app",
    "zh": {
@@ -316,7 +332,9 @@
     ],
     "problem": "付費課程很貴，但很多人都有願意拿來交換的專長。",
     "role": "一人完成：產品、全端開發與部署。",
-    "linkLabel": "開啟 App"
+    "linkLabel": "開啟 App",
+    "approach": "用 Supabase 做資料庫與會員、Vercel 部署、Stripe 處理金流、Web Push 發送推播，從零打造全端 PWA。",
+    "results": "已上線，所有測試情境都通過。"
    },
    "icon": "media/icons/jiyu.webp"
   },
@@ -344,8 +362,8 @@
    },
    "problem": "Students practice past exam questions but get little explanation of what they got wrong.",
    "role": "Solo: product definition, design and development.",
-   "approach": "",
-   "results": "",
+   "approach": "Questions are organized by subject, semester and exam range, with a choice of textbook publisher and difficulty, and every wrong answer gets a step-by-step explanation. Streaks and boss battles keep students coming back, and parent accounts show practice progress.",
+   "results": "Covers all five CAP subjects, with an elementary edition for grades 5 and 6 in Chinese and math.",
    "link": "https://claude.ai/artifact/N4Q1DjUVV3nsjrZjSWwuF1",
    "linkLabel": "Try the demo",
    "zh": {
@@ -361,7 +379,9 @@
     ],
     "problem": "學生練了很多考古題，卻很少得到錯在哪裡的解說。",
     "role": "一人完成：產品定義、設計與開發。",
-    "linkLabel": "試玩網頁版"
+    "linkLabel": "試玩網頁版",
+    "approach": "題目依科目、學期、段考範圍分類，可選書局版本與難度，錯題有逐步講解。用連勝和打魔王讓學生願意每天練習，家長帳號可以看練習狀況。",
+    "results": "涵蓋會考五科，並延伸出國小五、六年級的國語和數學。"
    },
    "icon": "media/icons/cap.webp"
   },
@@ -389,8 +409,8 @@
    },
    "problem": "Puzzle games for teens rarely give the puzzles a story worth following.",
    "role": "Solo: story, puzzle design, development and release.",
-   "approach": "",
-   "results": "",
+   "approach": "One drawer, one story, running from mystery to horror. Every puzzle has a hint, chapters can be replayed, and there are multiple endings. Fully offline, with no account, ads or tracking.",
+   "results": "Live on the App Store.",
    "link": "https://apps.apple.com/tw/app/id6832249694",
    "linkLabel": "Download on the App Store",
    "zh": {
@@ -406,7 +426,9 @@
     ],
     "problem": "給青少年的解謎遊戲，很少有值得跟著走下去的故事。",
     "role": "一人完成：劇本、謎題設計、開發與上架。",
-    "linkLabel": "App Store 下載"
+    "linkLabel": "App Store 下載",
+    "approach": "一個抽屜一個故事，從懸疑寫到恐怖，每題都有提示，可選章節，有多重結局。完全離線，不需要帳號，沒有廣告也不追蹤。",
+    "results": "已在 App Store 上架。"
    },
    "icon": "media/icons/mixia.webp"
   }
