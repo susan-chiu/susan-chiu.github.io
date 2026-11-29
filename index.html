@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Noto+Serif+TC:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Noto+Sans+TC:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: a single descent — the page reads as a dive log, each section a deeper depth, with a brass gauge tracking depth on wide screens. Single committed dark (deep-sea) look. */
 :root{
@@ -979,6 +979,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
     document.title=l==='zh'?'Susan Chiu 作品集':'Susan Chiu Portfolio';
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false')});
     var dc=document.getElementById('dClose');if(dc)dc.setAttribute('aria-label',T('Close'));
+    if(l==='zh'&&!document.getElementById('fzh')){var fz=document.createElement('link');fz.id='fzh';fz.rel='stylesheet';fz.href='https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap';document.head.appendChild(fz)}
     applyStatic();
     var eb0=document.getElementById('editBtn');if(eb0)eb0.textContent=E(eb0.getAttribute('aria-pressed')==='true'?'Done':'Edit');
     if(!silent)render();
