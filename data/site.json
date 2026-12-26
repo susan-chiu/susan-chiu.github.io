@@ -227,8 +227,8 @@
    "role": "Solo: product, design, development and app-store release.",
    "approach": "Wrapped the web app as iOS and Android apps with Capacitor and built them in the cloud with Codemagic. Six signature features were built in order, from the \"Can I dive today?\" signal to 3D track replay.",
    "results": "Live on the App Store.",
-   "link": "https://claude.ai/artifact/7U7Zq7CdwLN9uf1UdYmFVE",
-   "linkLabel": "Open web demo",
+   "link": "https://apps.apple.com/tw/app/id6830555352",
+   "linkLabel": "Download on the App Store",
    "zh": {
     "title": "潛境 SubVerse",
     "subtitle": "台灣潛水夥伴",
@@ -242,7 +242,7 @@
     ],
     "problem": "台灣潛水員要查海況、記日誌、帶證照，資訊散在各個 App 和網站。",
     "role": "一人完成：產品、設計、開發與上架。",
-    "linkLabel": "開啟網頁版",
+    "linkLabel": "App Store 下載",
     "approach": "以 Capacitor 把網頁打包成 iOS／Android App，用 Codemagic 雲端建置。6 項特色功能依序開發，從「今天能不能下水」燈號開始，到 3D 航跡重播。",
     "results": "已在 App Store 上架。"
    },
@@ -431,6 +431,53 @@
     "results": "已在 App Store 上架。"
    },
    "icon": "media/icons/mixia.webp"
+  },
+  {
+   "id": "crispy",
+   "section": "personal",
+   "title": "Crispy Squishy",
+   "subtitle": "Taiwanese street-food ASMR",
+   "status": "Pre-launch",
+   "tone": "build",
+   "desc": "Taiwanese street food wrapped in a crunchy wax shell. Press until it cracks, rub off the crumbs, spin it around and squish the soft core, then re-coat it and go again.",
+   "features": [
+    "29 snacks in 3D, spun 360° as you squish",
+    "A tour of seven Taiwanese night markets, serving what customers order",
+    "Type your worries on the shell and crush them",
+    "One free blind-box wax ball every day"
+   ],
+   "tags": [
+    "3D",
+    "ASMR",
+    "iOS + Android",
+    "Capacitor"
+   ],
+   "cover": {
+    "file": "media/crispy-cover.webp"
+   },
+   "icon": "media/icons/crispy.webp",
+   "problem": "Squishy toys are satisfying, but a real one breaks after a single go, and few of them feel local.",
+   "role": "Solo: concept, art direction, game design and development.",
+   "approach": "Built as a web game with 3D snacks and adjustable crack sounds, packaged for iOS and Android with Capacitor. No sign-up and fully playable offline; the only ads are optional videos for extra blind boxes.",
+   "results": "Store listing, screenshots and privacy policy are ready for the App Store and Google Play release.",
+   "link": "",
+   "linkLabel": "",
+   "zh": {
+    "title": "脆一下｜脆皮捏捏",
+    "subtitle": "台灣小吃捏捏解壓",
+    "status": "上架準備中",
+    "desc": "把台灣小吃裹上一層脆脆的蠟殼。按住到它喀嚓裂開，搓掉碎片、轉一圈捏背面，最後揉軟軟的芯，捏完一鍵重新裹蠟再來。",
+    "features": [
+     "29 款 3D 小吃，360 度轉著捏",
+     "環島七大夜市，客人點什麼就捏什麼",
+     "把煩惱打在殼上捏爆",
+     "每天一顆免費盲盒蠟球"
+    ],
+    "problem": "捏捏玩具很療癒，但真的捏碎就沒了，也很少有台灣味。",
+    "role": "一人完成：構想、美術方向、遊戲設計與開發。",
+    "approach": "以網頁遊戲開發 3D 小吃與可調整的碎裂音效，用 Capacitor 打包成 iOS／Android App。不用註冊、可離線玩，唯一的廣告是想多開盲盒時自願觀看的短片。",
+    "results": "商店文案、截圖與隱私權政策都已完成，準備上架 App Store 與 Google Play。"
+   }
   }
  ],
  "items": {
@@ -688,6 +735,64 @@
     "date": "",
     "file": "media/smartsats-demo.mp4",
     "poster": "media/smartsats-demo-poster.webp"
+   }
+  ],
+  "crispy": [
+   {
+    "id": "crispy-feat",
+    "type": "image",
+    "title": "Feature graphic",
+    "title_zh": "宣傳圖",
+    "date": "",
+    "file": "media/crispy-feature.webp"
+   },
+   {
+    "id": "crispy-01",
+    "type": "image",
+    "title": "Screenshot 1",
+    "title_zh": "App 畫面 1",
+    "date": "",
+    "file": "media/crispy-01.webp"
+   },
+   {
+    "id": "crispy-02",
+    "type": "image",
+    "title": "Screenshot 2",
+    "title_zh": "App 畫面 2",
+    "date": "",
+    "file": "media/crispy-02.webp"
+   },
+   {
+    "id": "crispy-03",
+    "type": "image",
+    "title": "Screenshot 3",
+    "title_zh": "App 畫面 3",
+    "date": "",
+    "file": "media/crispy-03.webp"
+   },
+   {
+    "id": "crispy-04",
+    "type": "image",
+    "title": "Screenshot 4",
+    "title_zh": "App 畫面 4",
+    "date": "",
+    "file": "media/crispy-04.webp"
+   },
+   {
+    "id": "crispy-05",
+    "type": "image",
+    "title": "Screenshot 5",
+    "title_zh": "App 畫面 5",
+    "date": "",
+    "file": "media/crispy-05.webp"
+   },
+   {
+    "id": "crispy-06",
+    "type": "image",
+    "title": "Screenshot 6",
+    "title_zh": "App 畫面 6",
+    "date": "",
+    "file": "media/crispy-06.webp"
    }
   ]
  },
