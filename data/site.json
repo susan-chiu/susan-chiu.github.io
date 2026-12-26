@@ -445,6 +445,87 @@
     "poster": "media/mixia-trailer-poster.webp"
    },
    {
+    "id": "mixia-tr-yunding",
+    "type": "video",
+    "title": "Trailer · Yunding Inn: House Rules",
+    "date": "",
+    "file": "media/mixia-yunding.mp4",
+    "title_zh": "預告片・雲頂旅社住宿須知",
+    "poster": "media/mixia-yunding-poster.webp"
+   },
+   {
+    "id": "mixia-tr-metro",
+    "type": "video",
+    "title": "Trailer · The Last Metro",
+    "date": "",
+    "file": "media/mixia-metro.mp4",
+    "title_zh": "預告片・末班捷運",
+    "poster": "media/mixia-metro-poster.webp"
+   },
+   {
+    "id": "mixia-tr-wonders",
+    "type": "video",
+    "title": "Trailer · Seven School Mysteries",
+    "date": "",
+    "file": "media/mixia-wonders.mp4",
+    "title_zh": "預告片・校園七大不可思議",
+    "poster": "media/mixia-wonders-poster.webp"
+   },
+   {
+    "id": "mixia-tr-live",
+    "type": "video",
+    "title": "Trailer · Ghost Livestream",
+    "date": "",
+    "file": "media/mixia-live.mp4",
+    "title_zh": "預告片・幽靈直播",
+    "poster": "media/mixia-live-poster.webp"
+   },
+   {
+    "id": "mixia-tr-seventh",
+    "type": "video",
+    "title": "Trailer · The Seventh Person",
+    "date": "",
+    "file": "media/mixia-seventh.mp4",
+    "title_zh": "預告片・第七個人",
+    "poster": "media/mixia-seventh-poster.webp"
+   },
+   {
+    "id": "mixia-tr-nightmare",
+    "type": "video",
+    "title": "Trailer · Period Zero",
+    "date": "",
+    "file": "media/mixia-nightmare.mp4",
+    "title_zh": "預告片・第零節",
+    "poster": "media/mixia-nightmare-poster.webp"
+   },
+   {
+    "id": "mixia-tr-haunt",
+    "type": "video",
+    "title": "Trailer · The Haunted House Is Full",
+    "date": "",
+    "file": "media/mixia-haunt.mp4",
+    "title_zh": "預告片・鬼屋客滿",
+    "poster": "media/mixia-haunt-poster.webp"
+   },
+   {
+    "id": "mixia-tr-loop",
+    "type": "video",
+    "title": "Trailer · Friday, Again",
+    "date": "",
+    "file": "media/mixia-loop.mp4",
+    "title_zh": "預告片・重來的星期五",
+    "poster": "media/mixia-loop-poster.webp"
+   },
+   {
+    "id": "mixia-tr-eighth",
+    "type": "video",
+    "title": "Trailer · The Eighth Period",
+    "date": "",
+    "file": "media/mixia-eighth.mp4",
+    "title_zh": "預告片・第八節課",
+    "poster": "media/mixia-eighth-poster.webp"
+   },
+   {
     "id": "mixia-01",
     "type": "image",
     "title": "Screenshot 1",
@@ -553,6 +634,33 @@
     "date": "",
     "file": "media/subverse-demo.mp4",
     "poster": "media/subverse-demo-poster.webp"
+   },
+   {
+    "id": "subverse-promo-cond",
+    "type": "video",
+    "title": "Promo · Can I dive today?",
+    "date": "",
+    "file": "media/subverse-promo-cond.mp4",
+    "title_zh": "宣傳短片・今天能不能下水",
+    "poster": "media/subverse-promo-cond-poster.webp"
+   },
+   {
+    "id": "subverse-promo-log",
+    "type": "video",
+    "title": "Promo · Log every dive",
+    "date": "",
+    "file": "media/subverse-promo-log.mp4",
+    "title_zh": "宣傳短片・每一潛都記下來",
+    "poster": "media/subverse-promo-log-poster.webp"
+   },
+   {
+    "id": "subverse-promo-ava",
+    "type": "video",
+    "title": "Promo · Explore with a buddy",
+    "date": "",
+    "file": "media/subverse-promo-ava.mp4",
+    "title_zh": "宣傳短片・帶著夥伴去探險",
+    "poster": "media/subverse-promo-ava-poster.webp"
    },
    {
     "id": "subverse-feat",
