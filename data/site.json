@@ -674,6 +674,14 @@
   ],
   "subverse": [
    {
+    "id": "subverse-web",
+    "type": "link",
+    "title": "Try the web demo",
+    "title_zh": "開啟網頁試玩版",
+    "date": "",
+    "url": "https://claude.ai/artifact/7U7Zq7CdwLN9uf1UdYmFVE"
+   },
+   {
     "id": "subverse-demo",
     "type": "video",
     "title": "Walkthrough · trip prep to a 3D route dive",
